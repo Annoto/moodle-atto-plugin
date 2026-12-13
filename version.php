@@ -31,5 +31,5 @@ $plugin->supported = [311, 502];        // Atto is core up to 4.5; on 5.x it nee
 $plugin->maturity  = MATURITY_BETA;
 $plugin->component = 'atto_annoto';
 $plugin->dependencies = [
-    'local_annoto' => 2026111900,
+    'local_annoto' => 2026121400,
 ];
